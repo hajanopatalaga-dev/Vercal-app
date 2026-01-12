@@ -1,10 +1,31 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>My First Website</title>
-  </head>
-  <body>
-    <h1>Hello World!</h1>
-    <p>This is my first GitHub page.</p>
-  </body>
+<head>
+    <title>Payment Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        .payment-info {
+            margin: 20px auto;
+            width: 300px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .amount, .upi {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Payment Page</h1>
+    <div class="payment-info">
+        <div class="amount">Amount: ₹<span id="amount">13275</span></div>
+        <div class="upi">UPI ID: <span id="upi">sakkuma****@axl</span></div>
+    </div>
+</body>
 </html>
